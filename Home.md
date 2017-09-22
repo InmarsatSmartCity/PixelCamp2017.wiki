@@ -1,0 +1,4 @@
+# Inmarsat Challenge for Pixel Camp 2017
+## Background
+Smart Cities and Connected Communities promise to improve citizen wellbeing. Inmarsat enables smart infrastructure, particularly in developing countries where there is a lack of adequate network connectivity. There is a wide choice of connected things available on the market which can be used to measure stuff in a city. So, we’ve deployed several pilot projects using our satellite and LoRa LPWAN networks with off-the-shelf sensors. But we have a general problem, we haven’t yet found a way to really improve peoples’ lives in the city.
+
