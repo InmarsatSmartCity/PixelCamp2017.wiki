@@ -6,7 +6,15 @@ Smart Cities and Connected Communities promise to improve citizen wellbeing. Inm
 - [the AirBoard](https://github.com/InmarsatSmartCity/PixelCamp2017/wiki/The-AirBoard)
 - [EL-PR-1 USB Programmer/Debugger](https://github.com/InmarsatSmartCity/PixelCamp2017/wiki/EL-PR-1)  
 - LoRa  
+- Extension Boards
+  - EL-GR-1  
+  - EL-GR-2
+  - EL-RS-1
+  - EL-PS-1 
 - Sensors  
+- Mechanical Info  
 
 ## Tutorials
-
+- Arduino IDE Configuration  
+- Assembling a prototype device  
+- Using the EL-PR-1 with the AirBoard  
