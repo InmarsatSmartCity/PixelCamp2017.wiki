@@ -4,14 +4,11 @@ The AirBoard is a wireless, modular and ultra low-power prototyping platform for
 
 It features a "Bee" socket to host XBee, Bluetooth, BLE, WiFi, GSM/GPRS, SIGFOX and LoRa WAN shields, an open solderless breadboard and a built-in battery with ultra-low Power Management System for years of autonomy.
 
-
 Much like the Fio, the AirBoard was designed to be programmable over-the-air via an external wireless shield, although featuring two independent channels for XBee and Bluetooth.
 
-*Note:* The AirBoard comes with a UL1642, CB/IEC62133, UN38.3 fully certified built-in battery. It passed all EMC, ESD, altitude, thermal, vibration, shock, drop, impact, crush, short-circuit, overcharge, discharge, fire & hazardous materials tests.
+*Note:* The AirBoard comes with a UL1642, CB/IEC62133, UN38.3 fully certified built-in battery. It passed all EMC, ESD, altitude, thermal, vibration, shock, drop, impact, crush, short-circuit, overcharge, discharge, fire & hazardous materials tests. Twice as small, more compact, with built-in LiPo battery and charger, Power and Battery Management System and power RGB LED,  the AirBoard draws 70,000 times less power in sleep mode than an Arduino UNO.
 
-*Note:* The AirBoard is an improved version of the Arduino Fio. Twice as small, more compact, with built-in LiPo battery and charger, Power and Battery Management System and power RGB LED,  the AirBoard draws 70,000 times less power in sleep mode than an Arduino UNO.
-
-*Note:* The microUSB connector is used exclusively for battery charging.  Therefore the USB port will not be recognized by your computer. To upload a new program, you will need additional wireless shields such as XBee or BLE and their associated USB dongle, or an external FTDI cable.
+*Note:* The microUSB connector is used exclusively for battery charging.  Therefore the USB port will not be recognized by your computer. To upload a new program, you will need to use an add-on programmer/debugger board like the fieldcloud [EL-PR-1](https://github.com/InmarsatSmartCity/PixelCamp2017/wiki/EL-PR-1).
 ## Technical Specifications
 ![AirBoard Overview](http://www.theairboard.cc/wp-content/uploads/2015/12/tech-specs-1024x572.png)
 
