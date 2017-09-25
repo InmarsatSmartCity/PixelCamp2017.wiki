@@ -17,6 +17,8 @@ Once drivers are installed, connect the EL-PR-1 board to your PC and open the De
 
 ![DeviceManager](https://doc.flcl.co/img/CP2105-devmgr-windows.png)
 
+**NOTE:** the Enhanced COM port is used for programming and the Standard COM port is used for debugging. 
+
 ### Linux
 
 ## Documentation
