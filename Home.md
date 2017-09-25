@@ -23,7 +23,7 @@ To help you hack a prototype device during Pixels Camp 2017 we have a few [ELIOT
   - EL-GR-1  
   - EL-GR-2
   - EL-RS-1
-  - EL-PS-1 
+- Power Supply Board EL-PS-1 
 - Sensors  
   - [Barometer](https://doc.flcl.co/guides/barometer.pdf)
   - [Bargraph](https://doc.flcl.co/guides/bargraph.pdf)
