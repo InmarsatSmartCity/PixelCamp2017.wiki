@@ -25,6 +25,15 @@ To help you hack a prototype device during Pixels Camp 2017 we have a few [ELIOT
   - EL-RS-1
   - EL-PS-1 
 - Sensors  
+  - [Barometer](https://doc.flcl.co/guides/barometer.pdf)
+  - [Bargraph](https://doc.flcl.co/guides/bargraph.pdf)
+  - [GPS](https://doc.flcl.co/guides/gps.pdf)
+  - [Moisture](https://doc.flcl.co/guides/moisture.pdf)
+  - [Gas/Smoke](https://doc.flcl.co/guides/smoke.pdf)
+  - [Temperature/Humidity](https://doc.flcl.co/guides/temphum.pdf)
+  - [Ultrasonic Distance/Presence](https://doc.flcl.co/guides/ultrasound.pdf)
+  - [Water Level](https://doc.flcl.co/guides/waterlevel.pdf)
+  - [3-Axis Accelerometer](https://doc.flcl.co/guides/accelerometer.pdf)
 - Mechanical Info  
 
 ## Tutorials
