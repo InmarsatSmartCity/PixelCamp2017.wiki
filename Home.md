@@ -2,6 +2,11 @@
 ## Background
 Smart Cities and Connected Communities promise to improve citizen wellbeing. Inmarsat enables smart infrastructure, particularly in developing countries where there is a lack of adequate network connectivity. There is a wide choice of connected things available on the market which can be used to measure stuff in a city. So, we’ve deployed several pilot projects using our satellite and LoRa LPWAN networks with off-the-shelf sensors. But we have a general problem, we haven’t yet found a way to really improve peoples’ lives in the city.
 
+## ELIOT (Experimental Internet of Things) ELITE Kits
+To help you hack a prototype device during Pixels Camp 2017 we have a few [ELIOT](http://eliot.in) kits containing a selection of embedded hardware.  
+
+![ELIOT ELITE](https://doc.flcl.co/img/ELIOT-ELITE.png)
+
 ## Technical Info
 - [the AirBoard](https://github.com/InmarsatSmartCity/PixelCamp2017/wiki/The-AirBoard)
 - [EL-PR-1 USB Programmer/Debugger](https://github.com/InmarsatSmartCity/PixelCamp2017/wiki/EL-PR-1)  
