@@ -13,8 +13,12 @@ Much like the Fio, the AirBoard was designed to be programmable over-the-air via
 ![AirBoard Overview](http://www.theairboard.cc/wp-content/uploads/2015/12/tech-specs-1024x572.png)
 
 **Edge Connector Pinout**
-![Pinout](http://www.theairboard.cc/wp-content/uploads/2015/11/pinout1.png)
-![Details](http://www.theairboard.cc/wp-content/uploads/2015/12/J1.png)
+![Pinout](http://www.theairboard.cc/wp-content/uploads/2015/11/pinout1.png)  
+![Details](http://www.theairboard.cc/wp-content/uploads/2015/12/J1.png)  
+**Bee Shield Pinout**
+![Pinout](http://www.theairboard.cc/wp-content/uploads/2015/12/bare-board.png)  
+![Details](http://www.theairboard.cc/wp-content/uploads/2015/12/J2.png)
+![Details](http://www.theairboard.cc/wp-content/uploads/2015/12/J3.png)
 
 ## Documentation
 - [Datasheet](http://www.theairboard.cc/wp-content/uploads/2015/12/theairboard_datasheet.pdf)  
