@@ -6,6 +6,12 @@ Smart Cities and Connected Communities promise to improve citizen wellbeing. Inm
 To help you hack a prototype device during Pixels Camp 2017 we have a few [ELIOT](http://eliot.in) kits containing a selection of embedded hardware.  
 
 ![ELIOT ELITE](https://doc.flcl.co/img/ELIOT-ELITE.png)
+### Kit Contents
+- the AirBoard - an autonomous 8-bit microcontroller board (100% Arduino compatible)  
+- LoRa module - wireless communication using Inmarsat's LPWAN service  
+- USB Programmer/Debugger board - for deploying embedded code  
+- Extension boards - easily connect sensors, external power and serial interfaces  
+- Sensors - a selection of environmental sensors  
 
 ## Technical Info
 - [the AirBoard](https://github.com/InmarsatSmartCity/PixelCamp2017/wiki/The-AirBoard)
