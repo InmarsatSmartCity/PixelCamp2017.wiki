@@ -4,7 +4,7 @@ The fieldcloud EL-PR-1 is a dual serial UART add-on board for programming/debugg
 
 
 ## Technical Specifications
-
+![EL-PR-1](https://doc.flcl.co/img/EL-PR-1-revP2.png)
 
 ## Documentation
 - [Schematics](https://doc.flcl.co/schematics/402dbg_sch_p2b.pdf)
