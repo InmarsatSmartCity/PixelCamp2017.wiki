@@ -18,7 +18,7 @@ To help you hack a prototype device during Pixels Camp 2017 we have a few [ELIOT
 ## Technical Info
 - [the AirBoard](https://github.com/InmarsatSmartCity/PixelCamp2017/wiki/The-AirBoard)
 - [EL-PR-1 USB Programmer/Debugger](https://github.com/InmarsatSmartCity/PixelCamp2017/wiki/EL-PR-1)  
-- [LoRaWAN](https://github.com/InmarsatSmartCity/PixelCamp2017/wiki/LoRaWAN-Connectivity)  
+- [LoRaWAN](https://github.com/InmarsatSmartCity/PixelCamp2017/wiki/LoRaWAN)  
 - Extension Boards
   - EL-GR-1  
   - EL-GR-2
