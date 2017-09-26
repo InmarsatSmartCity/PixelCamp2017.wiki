@@ -1,4 +1,4 @@
-# Leveraging LPWAN Connectivity for the Internet of Things
+# LPWAN Connectivity for the Internet of Things
 ## Overview
 
 
