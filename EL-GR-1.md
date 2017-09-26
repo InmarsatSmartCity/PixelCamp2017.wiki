@@ -1,5 +1,8 @@
-# fieldcloud Grove Single Sensor Adapter (3.3V) - EL-GR-1
+# ELIOT Grove Single Adapter (3.3V)
 ## Overview
+The EL-GR-1 is a simple adapter board which allows [Seeedstudio](https://www.seeedstudio.com/)'s popular [Grove](https://www.seeedstudio.com/category/Grove-c-1003.html) format sensors to be connected easily to the [AirBoard](https://github.com/InmarsatSmartCity/PixelCamp2017/wiki/The-AirBoard).
 
-## Documentation
-- [Schematics](https://doc.flcl.co/schematics/402ext2_sch_p3a.pdf)
+![EL-GR-1](https://doc.flcl.co/img/EL-GR-1.png)  
+
+There are no active electronic components on the PCB. Basically the board connects 
+  
