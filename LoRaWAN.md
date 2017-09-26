@@ -17,10 +17,11 @@ Inmarsat Satellite technologies functions as a singular network on a global scal
 
 The Network Server manages the data intelligence and network complexity and will filter redundant received packets, perform security checks, schedule acknowledgments through the optimal gateway, and perform adaptive data rate management (ADR enables capacity scalability). In the event that an end-node is mobile, no handover is required from gateway to gateway, a critical feature to enable asset tracking applications (a major target application for IoT).
 
-
+## LoRa Modem Hardware
+We are 
 [Product Page](http://www.atim.com/en/produits/catalogue/rf-modules/radio-module-lorawan-arm-n8-lw/)
 
 ## Documentation
-[LoRa Alliance web site](https://www.lora-alliance.org/)
+[LoRa Alliance web site](https://www.lora-alliance.org/)  
 [Datasheet](https://doc.flcl.co/guides/lora-module.pdf)  
 [User Guide](https://doc.flcl.co/datasheets/ATIM_ARM-N8-LW_UG_EN.pdf)  
