@@ -3,4 +3,5 @@
 
 
 ## Documentation
-[User Guide/Datasheet](https://doc.flcl.co/datasheets/ATIM_ARM-N8-LW_UG_EN.pdf)
+[Datasheet](https://doc.flcl.co/guides/lora-module.pdf)
+[User Guide](https://doc.flcl.co/datasheets/ATIM_ARM-N8-LW_UG_EN.pdf)
