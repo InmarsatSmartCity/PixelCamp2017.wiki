@@ -36,6 +36,11 @@ To help you hack a prototype device during Pixels Camp 2017 we have a few [ELIOT
   - [3-Axis Accelerometer](https://doc.flcl.co/guides/accelerometer.pdf)
 - Mechanical Info  
 
+## Data Access API
+A simple RESTful Web API to retrieve data from LoRa devices.
+
+[API Specification](https://doc.eliot.in/inmarsat_pixels_camp) 
+
 ## Tutorials
 - Arduino IDE Configuration  
 - Assembling a prototype device  
