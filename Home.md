@@ -39,7 +39,9 @@ To help you hack a prototype device during Pixels Camp 2017 we have a few [ELIOT
 ## Data Access API
 A simple RESTful Web API to retrieve data from LoRa devices.
 
-[API Specification](https://doc.eliot.in/inmarsat_pixels_camp) 
+[API Specification](https://doc.eliot.in/inmarsat_pixels_camp)
+
+A example data visualization web page s available [here](https://freeboard.io/board/UdE_ZW).
 
 ## Tutorials
 - [Arduino IDE Configuration](https://github.com/InmarsatSmartCity/PixelCamp2017/wiki/ArduinoIDE)  
