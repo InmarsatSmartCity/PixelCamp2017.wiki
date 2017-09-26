@@ -20,6 +20,11 @@ Once drivers are installed, connect the EL-PR-1 board to your PC and open the De
 **NOTE:** the Enhanced COM port is used for programming and the Standard COM port is used for debugging. 
 
 ### Linux
+On most Linux systems the Silicon Labs Virtual COM Port driver is already part of the standard kernel modules. Plug the board into an available USB port and check whether the driver is loaded using
+
+`# dmesg`
+
+![DMESG](https://doc.flcl.co/img/CP2105-dmesg-linux.png)
 
 ## Documentation
 - [Datasheet](https://doc.flcl.co/datasheets/fieldcloud-EL-PR-1-datasheet.pdf)
