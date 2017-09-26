@@ -10,3 +10,7 @@ Plug the pin header on the EL-PR-1 into the Bee shield socket on the AirBoard
 - Keep the 3-pole switch in center position for programming
 - Plug your PC USB port into the EL-PR-1 not the AirBoard!
 
+## Power on the AirBoard
+![PowerOn](https://doc.flcl.co/img/airboard-power-on.png)
+
+
