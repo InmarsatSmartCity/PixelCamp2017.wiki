@@ -1,7 +1,22 @@
 # LPWAN Connectivity for the Internet of Things
 ## Overview
 ![LoRa Shield](https://doc.flcl.co/img/LORA.png)
-LoRaWAN is a long range, low power network technology which is used to connect Things to the Internet. The protocol is not native TCP/IP between device and access network, therefore a gateway service is used to expose a web API to user applications. This Wiki page does not offer a detailed explanation of the protocol or reference architectures as this information is available elsewhere.
+LoRaWAN™ is a standard adopted by the LoRa Alliance and defines the communication protocol and system architecture for Low Power Wide Area Networks (LPWAN). 
+
+[LoRa End to End](https://doc.flcl.co/img/lora-end-to-end.png)
+
+Networks are designed from the bottom up to optimize for battery lifetime, capacity, range, and cost and to support a major portion of the sensors and applications connected as the Internet of Things (IoT) that are needed to send small amounts of data over long distances, a few times per hour from varying environments.
+
+LoRa® is the physical layer (or modulation technique) utilized to create long range communication links.
+
+End-Nodes (sensors) can be associated with one or many gateways and use single hop bi-directional wireless communications to connect to gateways.
+
+LoRa® gateways are deployed within a long range star network architecture as multi-channel, multi-modem transceivers that can demodulate on multiple channels simultaneously and demodulate multiple signals within a channel simultaneously. A gateway functions as a transparent bridge and will forward the received packet from the end-node to a cloud-based network server via some backhaul (cellular, Ethernet, satellite, Wi-Fi).
+
+Inmarsat Satellite technologies functions as a singular network on a global scale and is used consistently to backhaul data - typically collected within remote regions where traditional terrestrial networks are lacking and/or unreliable. Additionally, as a singular operator, Inmarsat removes the burden to deal with multiple carries across geographical dispersed regions and countries.
+
+The Network Server manages the data intelligence and network complexity and will filter redundant received packets, perform security checks, schedule acknowledgments through the optimal gateway, and perform adaptive data rate management (ADR enables capacity scalability). In the event that an end-node is mobile, no handover is required from gateway to gateway, a critical feature to enable asset tracking applications (a major target application for IoT).
+
 
 [Product Page](http://www.atim.com/en/produits/catalogue/rf-modules/radio-module-lorawan-arm-n8-lw/)
 
