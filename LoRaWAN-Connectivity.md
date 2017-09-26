@@ -1,4 +1,4 @@
-# LPWAN Networking with LoRa
+# Leveraging LPWAN Connectivity for the Internet of Things
 ## Overview
 
 
