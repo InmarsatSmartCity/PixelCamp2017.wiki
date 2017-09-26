@@ -8,7 +8,7 @@ Choose Arduino Fio as your board type in the "Tools" menu (the AirBoard is deriv
 ![BoardType](https://doc.flcl.co/img/arduino-board-type.png)
 
 ## Arduino COM Port Selection
-Choose the appropriate COM port (check Windows Device Manager or Linux /dev directory). 
+Choose the appropriate COM port ([check](https://github.com/InmarsatSmartCity/PixelCamp2017/wiki/EL-PR-1) Windows Device Manager or Linux /dev directory). 
 ![COMSelection](https://doc.flcl.co/img/arduino-com-port.png)
 
 ## External References
