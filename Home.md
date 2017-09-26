@@ -20,10 +20,10 @@ To help you hack a prototype device during Pixels Camp 2017 we have a few [ELIOT
 - [EL-PR-1 USB Programmer/Debugger](https://github.com/InmarsatSmartCity/PixelCamp2017/wiki/EL-PR-1)  
 - [LoRaWAN](https://github.com/InmarsatSmartCity/PixelCamp2017/wiki/LoRaWAN)  
 - Extension Boards
-  - EL-GR-1  
-  - EL-GR-2
-  - EL-RS-1
-- Power Supply Board EL-PS-1 
+  - [EL-GR-1](https://github.com/InmarsatSmartCity/PixelCamp2017/wiki/EL-GR-1) - Single Grove sensor interface  
+  - [EL-GR-2](https://github.com/InmarsatSmartCity/PixelCamp2017/wiki/EL-GR-2) - Dual Grove sensor interface (with 3V/5V level shifting)  
+  - [EL-RS-1](https://github.com/InmarsatSmartCity/PixelCamp2017/wiki/EL-RS-1) - Real RS232 Serial Port and digital I/O interface
+- Power Supply Board [EL-PS-1]((https://github.com/InmarsatSmartCity/PixelCamp2017/wiki/EL-PS-1) 
 - Sensors  
   - [Barometer](https://doc.flcl.co/guides/barometer.pdf)
   - [Bargraph](https://doc.flcl.co/guides/bargraph.pdf)
