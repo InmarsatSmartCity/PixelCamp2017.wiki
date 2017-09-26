@@ -26,6 +26,8 @@ On most Linux systems the Silicon Labs Virtual COM Port driver is already part o
 
 ![DMESG](https://doc.flcl.co/img/CP2105-dmesg-linux.png)
 
+The first serial port /dev/ttyUSB0 is the Enhanced Port for programming and the second port /dev/ttyUSB1 is the Standard Port for debugging.
+
 ## Documentation
 - [Datasheet](https://doc.flcl.co/datasheets/fieldcloud-EL-PR-1-datasheet.pdf)
 - [Schematics](https://doc.flcl.co/schematics/402dbg_sch_p2b.pdf)
