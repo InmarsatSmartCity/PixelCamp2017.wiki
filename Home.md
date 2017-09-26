@@ -42,6 +42,6 @@ A simple RESTful Web API to retrieve data from LoRa devices.
 [API Specification](https://doc.eliot.in/inmarsat_pixels_camp) 
 
 ## Tutorials
-- Arduino IDE Configuration  
-- Assembling a prototype device  
-- Using the EL-PR-1 with the AirBoard  
+- [Arduino IDE Configuration](https://github.com/InmarsatSmartCity/PixelCamp2017/wiki/ArduinoIDE)  
+- [Assembling a prototype device](https://github.com/InmarsatSmartCity/PixelCamp2017/wiki/AssemblyGuide)  
+- [Using the EL-PR-1 with the AirBoard](https://github.com/InmarsatSmartCity/PixelCamp2017/wiki/PR-1-Airboard-Tutorial)  
