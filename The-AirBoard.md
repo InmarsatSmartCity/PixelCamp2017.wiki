@@ -1,4 +1,4 @@
-# Introduction
+# Sketch the Internet of Things. Fast. 
 ## Overview
 The AirBoard is a wireless, modular and ultra low-power prototyping platform for the Internet of Things (IoT), designed to explore, hack and deploy your killer idea in the field.
 
