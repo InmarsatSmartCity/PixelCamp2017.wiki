@@ -4,5 +4,7 @@ The EL-GR-1 is a simple adapter board which allows [Seeedstudio](https://www.see
 
 ![EL-GR-1](https://doc.flcl.co/img/EL-GR-1.png)  
 
-There are no active electronic components on the PCB. Basically the board connects 
+There are no active electronic components on the PCB.
+
+![GR-1-pinmap](https://doc.flcl.co/img/EL-GR-1-pinmap.png)  
   
