@@ -1,6 +1,6 @@
 # Setting up the Arduino IDE
 ## Arduino Programmer Type
-
+Choose AVR
 ![ProgrammerType](https://doc.flcl.co/img/arduino-programmer-type.png)  
 
 ## Arduino Board Type
