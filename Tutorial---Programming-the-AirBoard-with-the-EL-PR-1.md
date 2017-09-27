@@ -21,7 +21,7 @@ Plug the pin header on the EL-PR-1 into the Bee shield socket on the AirBoard
 Click upload (or Ctrl+U) to deploy firmware to the AirBoard.
 ![upload](https://doc.flcl.co/img/airboard-upload-sketch.png)  
 
-You can visually check that the TX/RX lights are flashing on the EL-PR-1 during the firmware upload.  
+You can [visually check that the TX/RX lights are flashing](https://youtu.be/GQwoFZSluSM) on the EL-PR-1 during the firmware upload.  
 
 Once the firmware has been deployed check the status log on the bottom half of the Arduino IDE screen. 
 ![uploaded](https://doc.flcl.co/img/airboard-sketch-uploaded.png)
