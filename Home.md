@@ -47,3 +47,11 @@ An example data visualization web page is available [here](https://freeboard.io/
 - [Arduino IDE Configuration](https://github.com/InmarsatSmartCity/PixelCamp2017/wiki/ArduinoIDE)  
 - [Assembling a prototype device](https://github.com/InmarsatSmartCity/PixelCamp2017/wiki/AssemblyGuide)  
 - [Using the EL-PR-1 with the AirBoard](https://github.com/InmarsatSmartCity/PixelCamp2017/wiki/Tutorial---Programming-the-AirBoard-with-the-EL-PR-1)  
+
+## Additional Sensors
+Some 3rd party environmental sensors have been deployed in the field by Inmarsat. Here is a list of datasheets and technical reference information:
+- [IR868LR Infrared Presence](https://doc.flcl.co/datasheets/3rdparty/FC0000-2-15-PIR_LoRa-00-DO-1.6.pdf)  
+- [LS-111 Carbon Dioxide](https://doc.flcl.co/datasheets/3rdparty/LS-111-CO2-specification_Ver 0.2_20161006.pdf)  
+- [LS-112 Carbon Monoxide](https://doc.flcl.co/datasheets/3rdparty/LS-112-CO-specification_Ver 0.2_20161006.pdf)  
+- [LS-113 PM2.5 Pollution](https://doc.flcl.co/datasheets/3rdparty/LS-113-PM2.5-specification_Ver 0.3_20161031.pdf) 
+- [LS-11x sensor payload data format](https://doc.flcl.co/datasheets/3rdparty/LS-11x-payload-format.pdf)   
